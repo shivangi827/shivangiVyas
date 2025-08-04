@@ -1,0 +1,65 @@
+// Variables
+$color-gold: #FFD700;
+$color-black: #000;
+$color-white: #fff;
+
+// Global styles
+body {
+  background-color: $color-black;
+  color: $color-white;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 2rem;
+  border-radius: 1rem;
+}
+
+// Avatar styles
+.avatar {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  border: 2px solid $color-gold;
+  object-fit: cover;
+}
+
+// Buttons
+.btn {
+  &-primary {
+    background-color: $color-gold;
+    color: $color-black;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+
+    &:hover {
+      background-color:$color-gold;
+    }
+  }
+
+  &-outline {
+    border: 2px solid $color-gold;
+    color: $color-gold;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+
+    &:hover {
+      background-color: $color-gold;
+      color: $color-black;
+    }
+  }
+}
+
+// Layout and utility classes as needed
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+}
