@@ -59,6 +59,7 @@
   font-size: 2rem;
   font-weight: 600;
   margin: 0 0 0.25rem 0;
+  text-align: center;
 }
 
 .title {
@@ -66,6 +67,53 @@
   color: #ccc;
   margin: 0 0 2rem 0;
   text-align: center;
+}
+
+/* Contact info container with glowing gold border */
+.contact-info {
+  margin-top: 1rem;
+  padding: 1rem 1.5rem;
+  border: 2px solid var(--orange-yellow-crayola);
+  border-radius: 12px;
+  box-shadow: 0 0 10px var(--orange-yellow-crayola);
+  background-color: rgba(255, 215, 0, 0.05); /* subtle gold transparent bg */
+  max-width: 320px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Each row aligns icon and text horizontally */
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.6rem;
+  font-size: 1rem;
+  color: #fff;
+}
+
+/* Last row margin reset */
+.contact-row:last-child {
+  margin-bottom: 0;
+}
+
+/* Icon styling */
+.contact-icon {
+  font-size: 1.3rem;
+  color: var(--orange-yellow-crayola);
+  flex-shrink: 0;
+}
+
+/* Links styling */
+.contact-info a {
+  color: var(--orange-yellow-crayola);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+  color: var(--vegas-gold);
+  text-decoration: underline;
 }
 
 /* Right column */
@@ -145,51 +193,4 @@
   .actions {
     justify-content: center;
   }
-}
-
-/* Contact info container with glowing gold border */
-.contact-info {
-  margin-top: 1rem;
-  padding: 1rem 1.5rem;
-  border: 2px solid var(--orange-yellow-crayola);
-  border-radius: 12px;
-  box-shadow: 0 0 10px var(--orange-yellow-crayola);
-  background-color: rgba(255, 215, 0, 0.05); /* subtle gold transparent bg */
-  max-width: 320px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-/* Each row aligns icon and text horizontally */
-.contact-row {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  margin-bottom: 0.6rem;
-  font-size: 1rem;
-  color: #fff;
-}
-
-/* Last row margin reset */
-.contact-row:last-child {
-  margin-bottom: 0;
-}
-
-/* Icon styling */
-.contact-icon {
-  font-size: 1.3rem;
-  color: var(--orange-yellow-crayola);
-  flex-shrink: 0;
-}
-
-/* Links styling */
-.contact-info a {
-  color: var(--orange-yellow-crayola);
-  text-decoration: none;
-  transition: color 0.3s ease;
-}
-
-.contact-info a:hover {
-  color: var(--vegas-gold);
-  text-decoration: underline;
 }
