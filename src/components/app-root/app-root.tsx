@@ -4,28 +4,36 @@ import { Route, match } from "stencil-router-v2";
 
 @Component({
   tag: 'app-root',
-  styleUrl: 'app-root.css',
-  shadow: true,
+  styleUrl: 'app-root.scss',
+  shadow: false,
 })
 export class AppRoot {
   render() {
     return (
-      <div>
-        <header>
-            <h1 onClick={() => Router.push("/")}>
-              Stencil App Starter
-            </h1>
-        </header>
+      <div class="app-root min-h-screen bg-black text-white">
+        <app-navbar />
 
-        <main>
+        <main class="main-content p-6">
           <Router.Switch>
             <Route path="/">
-              <app-home />
+              <home-page />
             </Route>
-            <Route
-              path={match("/profile/:name")}
-              render={({ name }) => <app-profile name={name} />}
-            />
+
+            <Route path="/resume">
+              <resume-page />
+            </Route>
+
+            <Route path="/blog">
+              <blog-page />
+            </Route>
+
+            <Route path="/contact">
+              <contactme-page />
+            </Route>
+
+            <Route path={match("/profile/:name")}>
+              {({ name }) => <app-profile name={name} />}
+            </Route>
           </Router.Switch>
         </main>
       </div>

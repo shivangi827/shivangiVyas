@@ -1,0 +1,34 @@
+:host {
+  --gold: #FFD700;
+}
+
+.navbar {
+  width: 100%;
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid #333;
+  font-weight: 600;
+}
+
+.nav-button {
+  background: none;
+  border: 2px solid transparent;
+  color: #fff;
+  padding: 0.5rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  border-radius: 12px;
+}
+
+.nav-button:hover,
+.nav-button:focus {
+  color: var(--gold);
+  border-color: var(--gold);
+  outline: none;
+}

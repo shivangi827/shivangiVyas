@@ -8,10 +8,16 @@ import { HTMLStencilElement, JSXBase } from "@stencil/core/internal";
 export namespace Components {
     interface AppHome {
     }
+    interface AppNavbar {
+    }
     interface AppProfile {
         "name": string;
     }
     interface AppRoot {
+    }
+    interface AppSidebar {
+    }
+    interface HomePage {
     }
 }
 declare global {
@@ -20,6 +26,12 @@ declare global {
     var HTMLAppHomeElement: {
         prototype: HTMLAppHomeElement;
         new (): HTMLAppHomeElement;
+    };
+    interface HTMLAppNavbarElement extends Components.AppNavbar, HTMLStencilElement {
+    }
+    var HTMLAppNavbarElement: {
+        prototype: HTMLAppNavbarElement;
+        new (): HTMLAppNavbarElement;
     };
     interface HTMLAppProfileElement extends Components.AppProfile, HTMLStencilElement {
     }
@@ -33,24 +45,48 @@ declare global {
         prototype: HTMLAppRootElement;
         new (): HTMLAppRootElement;
     };
+    interface HTMLAppSidebarElement extends Components.AppSidebar, HTMLStencilElement {
+    }
+    var HTMLAppSidebarElement: {
+        prototype: HTMLAppSidebarElement;
+        new (): HTMLAppSidebarElement;
+    };
+    interface HTMLHomePageElement extends Components.HomePage, HTMLStencilElement {
+    }
+    var HTMLHomePageElement: {
+        prototype: HTMLHomePageElement;
+        new (): HTMLHomePageElement;
+    };
     interface HTMLElementTagNameMap {
         "app-home": HTMLAppHomeElement;
+        "app-navbar": HTMLAppNavbarElement;
         "app-profile": HTMLAppProfileElement;
         "app-root": HTMLAppRootElement;
+        "app-sidebar": HTMLAppSidebarElement;
+        "home-page": HTMLHomePageElement;
     }
 }
 declare namespace LocalJSX {
     interface AppHome {
+    }
+    interface AppNavbar {
     }
     interface AppProfile {
         "name"?: string;
     }
     interface AppRoot {
     }
+    interface AppSidebar {
+    }
+    interface HomePage {
+    }
     interface IntrinsicElements {
         "app-home": AppHome;
+        "app-navbar": AppNavbar;
         "app-profile": AppProfile;
         "app-root": AppRoot;
+        "app-sidebar": AppSidebar;
+        "home-page": HomePage;
     }
 }
 export { LocalJSX as JSX };
@@ -58,8 +94,11 @@ declare module "@stencil/core" {
     export namespace JSX {
         interface IntrinsicElements {
             "app-home": LocalJSX.AppHome & JSXBase.HTMLAttributes<HTMLAppHomeElement>;
+            "app-navbar": LocalJSX.AppNavbar & JSXBase.HTMLAttributes<HTMLAppNavbarElement>;
             "app-profile": LocalJSX.AppProfile & JSXBase.HTMLAttributes<HTMLAppProfileElement>;
             "app-root": LocalJSX.AppRoot & JSXBase.HTMLAttributes<HTMLAppRootElement>;
+            "app-sidebar": LocalJSX.AppSidebar & JSXBase.HTMLAttributes<HTMLAppSidebarElement>;
+            "home-page": LocalJSX.HomePage & JSXBase.HTMLAttributes<HTMLHomePageElement>;
         }
     }
 }
